@@ -191,7 +191,7 @@ function Dashboard() {
         <div className="stat-card">
           <GrMoney />
           <h3>Tổng doanh thu</h3>
-          <p>{stats.totalRevenue ?stats.totalRevenue.toLocaleString("en-US"):0}</p>
+          <p>{stats.totalRevenue ? stats.totalRevenue.toLocaleString("en-US") : 0}</p>
         </div>
         <div className="stat-card">
           <FaUserFriends />
