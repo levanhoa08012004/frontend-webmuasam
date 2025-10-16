@@ -1,0 +1,80 @@
+.order-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin: 20px 0;
+
+  .step {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    color: #999;
+
+    .step-circle {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: #fff;
+      border: 4px solid #ccc;
+      display: block;
+      margin: 0 auto 8px;
+      z-index: 2;
+      position: relative;
+      .icon-status {
+        position: absolute;
+        left: 12px;
+        top: 0px;
+        font-size: 30px;
+      }
+    }
+
+    .step-label {
+      font-size: 12px;
+    }
+
+    &.completed .step-circle {
+      border: 4px solid green;
+      background-color: #fff;
+      .icon-status{
+        color: green;
+      }
+    }
+
+
+    &.current .step-circle {
+      border: 4px solid green;
+      background-color: green;
+      .icon-status{
+        color: #fff;
+
+      }
+    }
+
+    // Line nối các step
+    &:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 28px; // căn giữa circle
+      left: 50%;
+      width: 100%;
+      height: 3px;
+      background-color: #ccc;
+      z-index: 1;
+      transform: translateX(0%);
+    }
+
+    &.completed:not(:last-child)::after {
+      background-color: green;
+    }
+  }
+}
+
+.badge-error {
+  display: inline-block;
+  padding: 5px 10px;
+  background-color: #f44336;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 12px;
+}

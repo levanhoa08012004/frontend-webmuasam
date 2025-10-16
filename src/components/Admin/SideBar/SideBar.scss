@@ -1,0 +1,76 @@
+// Sidebar.scss
+
+$sidebar-bg: rgba(0, 0, 0, 0.6);
+$hover-bg: rgba(255, 255, 255, 0.15);
+$submenu-bg: rgba(255, 255, 255, 0.05);
+$submenu-hover-bg: rgba(255, 255, 255, 0.1);
+$text-color: #fff;
+$highlight-color: #00bfff;
+
+// Header
+.pro-sidebar {
+  .pro-sidebar-header {
+    background-color: $sidebar-bg;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    span {
+      color: $text-color;
+      font-weight: 600;
+      margin-left: 10px;
+      font-size: 1rem;
+    }
+  }
+
+  // Menu
+  .pro-menu-item {
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    > .pro-inner-item {
+      padding: 10px 20px;
+      border-radius: 5px;
+
+      &:hover {
+        background-color: $hover-bg;
+        transition: all 0.3s ease;
+      }
+    }
+  }
+
+  // Submenu
+  .pro-menu {
+    .pro-sub-menu {
+      .pro-inner-list-item {
+        background-color: $submenu-bg;
+
+        .pro-inner-item:hover {
+          background-color: $submenu-hover-bg;
+        }
+      }
+    }
+  }
+
+  // Footer
+  .pro-sidebar-footer {
+    background-color: $sidebar-bg;
+    padding: 15px 0;
+
+    .sidebar-btn-wrapper {
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        color: $text-color;
+        text-decoration: none;
+        font-size: 0.9rem;
+
+        &:hover {
+          color: $highlight-color;
+          transition: color 0.3s ease;
+        }
+      }
+    }
+  }
+}

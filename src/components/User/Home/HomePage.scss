@@ -1,0 +1,57 @@
+.home-page {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  .home-content {
+    
+    .voucher-home{
+
+      padding: 0 10%;
+    }
+    .best-selling-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      
+    }
+  }
+  .section-introduction {
+    margin: 100px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .introduction {
+      width: 80%;
+      margin: 20px 0;
+      gap: 40px;
+      display: flex;
+      .introduction-img {
+        flex: 1;
+        img {
+          width: 100%;
+          height: auto;
+        }
+      }
+      .introduction-content {
+        flex: 1;
+        p {
+          color: #868484;
+        }
+      }
+    }
+  }
+}
+.nav {
+  display: flex;
+  justify-content: center;
+  .nav-link {
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+  }
+}

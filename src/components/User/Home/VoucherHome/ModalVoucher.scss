@@ -1,0 +1,111 @@
+.modal-voucher {
+  .modal-content {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    overflow: hidden;
+  }
+
+  .modal-header {
+    background: #fff;
+    border-bottom: none;
+    display: flex;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 20px;
+    color: #d32f2f;
+    text-transform: uppercase;
+    position: relative;
+    span{
+        position: absolute;
+        left: 130px;
+    }
+  }
+
+  .modal-body {
+    padding: 20px 44px  !important;
+    font-size: 15px;
+    color: #333;
+    height: fit-content !important;
+  }
+
+  .voucher-item {
+    .voucher-content {
+      margin-bottom: 12px;
+
+      span {
+        display: block;
+        font-size: 14px;
+        color: #555;
+      }
+
+      > span:first-child {
+        font-weight: 600;
+        color: #222;
+        font-size: 16px;
+      }
+    }
+
+    .voucher-box {
+      border-top: 1px solid #eee;
+      padding-top: 10px;
+
+      .voucher-condition {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+
+        li {
+          font-size: 14px;
+          margin-bottom: 6px;
+          color: #444;
+        }
+      }
+    }
+  }
+
+  .button-view {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+
+
+    button {
+      color: #ea1616 !important;
+      padding: 8px 20px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid #d21414 !important;
+      transition: 0.2s;
+
+      &:first-child {
+        background: #fff !important;
+        border: 1px solid #d32f2f;
+        color: #d32f2f;
+
+        &:hover {
+          background: #d92d2d;
+          color: #fff;
+        }
+      }
+
+      &:last-child {
+        background: #d32f2f !important;
+        color: #fff !important;
+
+        &:hover {
+          background: #b71c1c;
+        }
+      }
+    }
+
+    .button-active {
+      background: #c44d1b !important;
+      color: #fff;
+      border: none;
+      pointer-events: none;
+    }
+  }
+}

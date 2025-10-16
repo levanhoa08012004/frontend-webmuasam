@@ -1,0 +1,133 @@
+.order-details-container {
+  .order-header {
+    h2 {
+      color: rgb(86, 85, 85);
+      font-size: 35px;
+      font-weight: 600;
+      text-align: center;
+    }
+  }
+  .order-info {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    .btn-back {
+      background-color: #1b67e1;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 18px;
+      width: 80%;
+      &:hover {
+        background-color: #bbb;
+      }
+    }
+    .order-info-user {
+        &:first-child{
+            margin-left: 10%;
+        }
+      .order-info-details {
+        color: rgb(148, 147, 147);
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin: 20px 300px;
+        padding: 20px;
+        font-size: 18px;
+        font-weight: 500;
+        text-decoration: none;
+        list-style: none;
+        border: 1px solid #dfdede;
+        border-radius: 20px;
+        width: 80%;
+        height: auto;
+
+        &:first-child {
+          margin-left: 0;
+        }
+        p {
+          border: 1px solid #dcdada;
+          border-radius: 20px;
+          padding: 10px;
+          b {
+            padding-left: 8px;
+          }
+        }
+      }
+    }
+  }
+  .order-item {
+    border: 1px solid #dedcdc;
+    margin: 50px 16%;
+    padding: 0px !important;
+    width: 70%;
+
+    .order-item-cart {
+      display: flex;
+      justify-content: space-between;
+      
+
+      .order-item-info {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 10px;
+        .order-item-image {
+          img {
+            width: 120px;
+            height: 150px;
+            object-fit: cover;
+          }
+        }
+      }
+
+      .order-item-details {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        font-size: 18px;
+        font-weight: 500;
+        color: rgb(86, 85, 85);
+        height: 100%;
+
+        .order-item-name {
+          p {
+            margin: 0;
+            padding: 0;
+          }
+        }
+      }
+      .order-item-quantity {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+        p {
+          bottom: 0;
+          right: 0;
+          margin: 20px;
+        }
+      }
+      .review-button{
+         display: flex;
+        justify-content: center;
+        align-items: center;
+        button{
+          margin: 10px;
+          border: none;
+          background-color: #1b67e1;
+          color: #fff;
+          border-radius: 3px;
+          padding: 5px 10px;
+          &:hover{
+            background-color: #4c87e7;
+            
+          }
+        }
+      }
+    }
+  }
+}

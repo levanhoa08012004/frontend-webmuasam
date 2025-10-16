@@ -1,0 +1,38 @@
+.card-title {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  display: -webkit-box;
+    -webkit-line-clamp: 2;     // tối đa 2 dòng
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-break: break-word;
+    min-height: 40px;
+}
+
+.thumbnail-container {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.thumbnail {
+  width: 40px;
+  height: 40px;
+  padding: 2px;
+  border-radius: 50%; // làm tròn
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.thumbnail:hover {
+  transform: scale(1.1);
+  border: 2px solid #d2d2d2;
+}
+
+.thumbnail.active {
+  border: 2px solid #2b2b2b;
+}

@@ -1,0 +1,71 @@
+.container-best {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  .best-name {
+    h3{
+      margin: 20px 0;
+    }
+  }
+  .container-card {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: auto;
+      
+  }
+  .card {
+    flex: 0 0 calc(20% - 24px);
+    border: 0;
+    border-radius: 0;
+    transition: transform 0.3s ease; // hiệu ứng mượt
+      &:hover {
+        transform: scale(1.05);
+        border: 1px solid #c7c7c8;
+      }
+    .card-img-fixed {
+      width: 100%; /* full width của card hoặc cột */
+      height: 280px; /* cao cố định */
+      object-fit: cover; /* crop ảnh để lấp đầy, không méo */
+      display: block;
+      border-radius: 0;
+    }
+    .price {
+      display: flex;
+      flex-direction: row;
+      color: red;
+      font-size: 18px;
+
+      .icon-money {
+        position: relative;
+        margin-right: 2px;
+        font-size: 10px;
+        top: 6px;
+        text-decoration: underline;
+      }
+    }
+    .quantity {
+      color: rgb(192, 191, 191);
+    }
+  }
+  .page-pagination {
+    width: 70%;
+    
+    margin-top: 10px;
+    .pagination {
+      float: right;
+      position: relative;
+      right: 15px;
+      .page-item {
+        margin-right: 5px;
+        .page-link{
+
+          border-radius: 40%;
+        }
+      }
+    }
+  }
+}
